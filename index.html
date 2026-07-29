@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manufacturing Enterprise Multi-Agent AI System</title>
+    <meta
+      name="description"
+      content="Premium enterprise-grade AI platform for manufacturing operations with specialized AI agents."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="brand-mark">ME</div>
+          <div>
+            <p class="eyebrow">Manufacturing Enterprise Multi-Agent AI System</p>
+            <h1>Luxury AI operations platform for global manufacturing leaders.</h1>
+          </div>
+        </div>
+        <div class="topbar-pill">Enterprise Package • Multi-Agent AI</div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="hero-badge">Premium Black & Gold Dashboard</span>
+            <h2>Secure, intelligent automation for sales, HR, ERP, support, analytics, and documents.</h2>
+            <p>
+              The AI Manager routes every request instantly to the most suitable specialist agent while maintaining enterprise security and executive-grade governance.
+            </p>
+            <div class="hero-actions">
+              <a href="#manager" class="primary-btn">Launch AI Manager</a>
+              <a href="#agents" class="ghost-btn">Explore Agents</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card__header">
+              <span class="status-dot"></span>
+              <span>Live enterprise orchestration</span>
+            </div>
+            <ul>
+              <li>Sales AI • Quotations & lead qualification</li>
+              <li>HR AI • Employee support & leave services</li>
+              <li>ERP AI • Production & inventory visibility</li>
+              <li>Support AI • Complaints & service tickets</li>
+              <li>Analytics AI • KPI and revenue intelligence</li>
+              <li>Document AI • Invoice, PO, and contract intelligence</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="agents" class="agents-section">
+          <div class="section-heading">
+            <p class="eyebrow">Specialized AI agents</p>
+            <h3>Every function is handled by a focused expert for premium operational performance.</h3>
+          </div>
+          <div class="agents-grid">
+            <article class="agent-card">
+              <h4>Sales AI Agent</h4>
+              <p>RFQ handling, quotations, lead qualification, order updates.</p>
+            </article>
+            <article class="agent-card">
+              <h4>HR AI Agent</h4>
+              <p>Leave balances, attendance, company policies, recruitment FAQ.</p>
+            </article>
+            <article class="agent-card">
+              <h4>ERP AI Agent</h4>
+              <p>Production progress, inventory, material availability, vendors.</p>
+            </article>
+            <article class="agent-card">
+              <h4>Customer Support AI</h4>
+              <p>Complaint registration, ticket tracking, warranty and installation support.</p>
+            </article>
+            <article class="agent-card">
+              <h4>Analytics AI</h4>
+              <p>Sales and production dashboards, KPI monitoring, business insights.</p>
+            </article>
+            <article class="agent-card">
+              <h4>Document AI</h4>
+              <p>Invoice analysis, PO extraction, contract lookup, specification search.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="manager" class="manager-shell">
+          <div class="manager-panel">
+            <div class="section-heading left">
+              <p class="eyebrow">AI Manager</p>
+              <h3>Intent-aware routing to the right specialist in milliseconds.</h3>
+            </div>
+            <div class="route-list">
+              <div class="route-item"><strong>“I need today’s production status”</strong><span>→ ERP AI Agent</span></div>
+              <div class="route-item"><strong>“How many leave days do I have?”</strong><span>→ HR AI Agent</span></div>
+              <div class="route-item"><strong>“I want a quotation”</strong><span>→ Sales AI Agent</span></div>
+              <div class="route-item"><strong>“Find Invoice INV-2026-150”</strong><span>→ Document AI</span></div>
+            </div>
+          </div>
+
+          <div class="chat-panel">
+            <div class="chat-header">
+              <div>
+                <p class="eyebrow">Live interaction</p>
+                <h3>Enterprise AI Console</h3>
+              </div>
+              <div class="chat-pill">AI Manager Active</div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+              <div class="message bot">
+                <strong>Welcome to the Enterprise Manufacturing AI Platform.</strong>
+                <p>How may I assist you today?</p>
+              </div>
+            </div>
+
+            <form id="chatForm" class="chat-form">
+              <input id="chatInput" type="text" placeholder="Ask about sales, HR, production, support, reports, or documents..." autocomplete="off" />
+              <button type="submit">Route</button>
+            </form>
+
+            <div class="suggestions">
+              <button class="suggestion-btn" data-text="Show this month's sales report">Sales report</button>
+              <button class="suggestion-btn" data-text="My machine has an issue">Support issue</button>
+              <button class="suggestion-btn" data-text="How many leave days do I have?">Leave balance</button>
+              <button class="suggestion-btn" data-text="Find Invoice INV-2026-150">Find invoice</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
